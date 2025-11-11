@@ -1,4 +1,3 @@
-import * as React from 'react';
 import TablePagination from '@mui/material/TablePagination';
 import {
   useGridApiContext,
@@ -20,7 +19,7 @@ export default function CustomPagination() {
       count={rowCount}
       page={page} 
       rowsPerPage={pageSize}
-      onPageChange={(event, newPage) => apiRef.current.setPage(newPage)}
+      onPageChange={(_event, newPage) => apiRef.current.setPage(newPage)}
       onRowsPerPageChange={(event) => {
         apiRef.current.setPageSize(Number(event.target.value));
       }}

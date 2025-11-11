@@ -20,7 +20,6 @@ const CompanyTable = <T extends GridValidRowModel & { id: string | number }>({
   pageSizeOptions = [5, 10],
   initialPageSize = 5,
   checkboxSelection = false,
-  height = '100%',
 }: CompanyTableProps<T>) => {
   const processedRows = React.useMemo(() => {
     return rows.map((row, index) => ({

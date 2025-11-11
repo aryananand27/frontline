@@ -13,7 +13,7 @@ const CompanyFilterModal: React.FC<FilterModalProps> = ({ open, onClose, onApply
   const locations = ['Mumbai', 'Bangalore', 'Gurgaon', 'Delhi', 'Noida', 'Pune', 'Hyderabad'];
   const industries = ['FinTech', 'EdTech', 'E-commerce', 'Food Tech', 'Logistics', 'IT Services', 'Banking'];
 
-  const toggle = (arr: string[], item: string, setter: React.Dispatch<React.SetStateAction<string[]>>) => {
+  const toggle = (_arr: string[], item: string, setter: React.Dispatch<React.SetStateAction<string[]>>) => {
     setter(prev => prev.includes(item) ? prev.filter(i => i !== item) : [...prev, item]);
   };
 
