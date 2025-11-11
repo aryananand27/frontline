@@ -16,7 +16,7 @@ interface CompaniesState {
   error: string | null;
 }
 
-const API_URL = 'https://frontline-delta.vercel.app/';
+const API_URL = 'https://frontline-delta.vercel.app/api/companies';
 
 export const fetchCompanies = createAsyncThunk<
   Company[],
